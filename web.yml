@@ -19,8 +19,8 @@ spec:
     spec:
       containers:
         - name: web-container
-          image: static-web:v1
-          imagePullPolicy: Never
+          image: ghcr.io/YOUR_USERNAME/static-web:v1
+          imagePullPolicy: Always
 
           ports:
             - containerPort: 80
