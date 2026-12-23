@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord Nitro - Level Up</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="top-navbar" id="mainNav" style="">
+
+    <a href="index.html" class="nav-logo">
+        <svg width="26" height="20" viewBox="0 0 71 55" fill="none">
+            <path d="M60.1 4.9C55.6 2.8 50.7 1.3 45.7.4c-.3.4-.9 1.3-1.3 2C38.6 1.5 32.9 1.5 27.1 2.4c-.5-.7-1.1-1.6-1.4-2C20.6 1.3 15.7 2.8 11.1 4.9 1.7 18.7-.9 32.1.3 45.4c6.2 4.6 12.1 7.3 17.8 9.1 1.4-1.9 2.7-3.9 3.8-6-1.9-.7-3.8-1.6-5.6-2.7.5-.3 1-.7 1.4-1 11.6 4.8 24.1 4.8 35.6 0 .4.3.9.7 1.4 1-1.8 1.1-3.7 2-5.6 2.7 1.1 2.1 2.3 4.1 3.7 6 5.8-1.8 11.7-4.5 17.8-9.1C72 30.1 68.1 16.8 60.1 4.9ZM23.7 37.3c-3.5 0-6.4-3.2-6.4-7.1s2.9-7.2 6.4-7.2 6.5 3.2 6.4 7.2c0 3.9-2.8 7.1-6.4 7.1Zm23.6 0c-3.5 0-6.4-3.2-6.4-7.1s2.9-7.2 6.4-7.2 6.4 3.2 6.4 7.2c0 3.9-2.8 7.1-6.4 7.1Z" fill="#fff"/>
+        </svg>
+        Discord
+    </a>
+
+    <ul class="nav-center">
+        
+        <li class="d-lg-none d-flex justify-content-between align-items-center w-100 mb-4 pb-3 border-bottom border-secondary">
+            <span style="font-weight: 800; font-size: 20px; color: #fff;">Discord</span>
+            <button id="closeMenuBtn" style="background: none; border: none; font-size: 32px; cursor: pointer; color: #b5bac1; line-height: 1;"><i class="bi bi-x"></i></button>
+        </li>
+
+        <li><a href="download.html">Download</a></li>
+
+        <li><a href="nitro.html">Nitro</a></li>
+
+        <li>
+            <span>Discover <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:220px;">
+                <a href="discover.html">
+                    <div class="dd-icon" style="background:#eef0ff;">🔍</div>
+                    <div><div class="dd-label">Server Directory</div><div class="dd-sub">Browse all communities</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff0f0;">🎮</div>
+                    <div><div class="dd-label">Trending Games</div><div class="dd-sub">Popular gaming servers</div></div>
+                </a>
+                <!-- <a href="#">
+                    <div class="dd-icon" style="background:#f0fff4;">🌟</div>
+                    <div><div class="dd-label">Featured Servers</div><div class="dd-sub">Staff picks</div></div>
+                </a> -->
+            </div>
+        </li>
+
+        <li>
+            <span>Safety <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:210px;">
+                <a href="safety.html">
+                    <div class="dd-icon" style="background:#f0fff4;">🛡️</div>
+                    <div><div class="dd-label">Safety Center</div><div class="dd-sub">Tools &amp; resources</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff5f5;">👨‍👩‍👧</div>
+                    <div><div class="dd-label">Family Center</div><div class="dd-sub">For parents &amp; teens</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#eef0ff;">📋</div>
+                    <div><div class="dd-label">Guidelines</div><div class="dd-sub">Community standards</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Quests <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff8e1;">⚔️</div>
+                    <div><div class="dd-label">Active Quests</div><div class="dd-sub">Complete &amp; earn rewards</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f3e5f5;">🏆</div>
+                    <div><div class="dd-label">Leaderboard</div><div class="dd-sub">Top players</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Support <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#e3f2fd;">❓</div>
+                    <div><div class="dd-label">Help Center</div><div class="dd-sub">FAQs &amp; guides</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fce4ec;">💬</div>
+                    <div><div class="dd-label">Contact Us</div><div class="dd-sub">Get in touch</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f1f8e9;">🐛</div>
+                    <div><div class="dd-label">Bug Reports</div><div class="dd-sub">Report an issue</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Blog <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#f0f0f0;">📰</div>
+                    <div><div class="dd-label">Latest News</div><div class="dd-sub">What's new at Discord</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#e8f5e9;">📢</div>
+                    <div><div class="dd-label">Announcements</div><div class="dd-sub">Product updates</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fce4ec;">🎉</div>
+                    <div><div class="dd-label">Engineering Blog</div><div class="dd-sub">Behind the scenes</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Developers <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:210px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#eef0ff;">📖</div>
+                    <div><div class="dd-label">Documentation</div><div class="dd-sub">API reference &amp; guides</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f0fff4;">🤖</div>
+                    <div><div class="dd-label">Developer Portal</div><div class="dd-sub">Build bots &amp; apps</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff8e1;">💻</div>
+                    <div><div class="dd-label">GameSDK</div><div class="dd-sub">Integrate Discord</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li><a href="careers.html">Careers</a></li>
+        
+        <li class="d-lg-none mt-auto pt-4 w-100 border-top border-secondary text-center">
+            <a href="login.html" class="btn w-100 mb-3 text-center" style="display: flex; align-items: center;justify-content: center; background: #5865F2; color: #fff; border-radius: 10px; font-weight: 600; padding: 10px 0;">Log In</a>
+            <a href="download.html" class="btn w-100 text-center" style="display: flex; align-items: center;justify-content: center; background: #fff; color: #23272A; border-radius: 10px; font-weight: 600; padding: 10px 0;">Download for Windows</a>
+        </li>
+
+    </ul>
+
+    <div class="nav-right d-flex align-items-center">
+        <a href="login.html" class="nav-login-btn" style="border-radius: 15px;">Log In</a>
+        <button class="nav-hamburger" id="mobileMenuBtn"><i class="bi bi-list"></i></button>
+    </div>
+
+</nav>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- Hero -->
+<section class="hero nitro-hero" style="padding-top:90px;">
+    <div>
+        <div style="font-size:60px; margin-bottom:16px;">💎</div>
+        <h1 style="font-size:48px;">Discord Nitro</h1>
+        <p>Level up your Discord experience with perks for you and your favourite servers.</p>
+
+        <!-- Billing toggle -->
+        <div class="billing-switch">
+            <span class="billing-label">Monthly</span>
+            <label class="switch">
+                <input type="checkbox" id="billingToggle">
+                <span class="slider"></span>
+            </label>
+            <span class="billing-label">Yearly</span>
+            <span class="save-badge">Save 16%!</span>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Cards -->
+<section class="section" style="background:#000000;">
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+
+            <!-- Nitro Basic -->
+            <div class="col-md-5">
+                <div class="pricing-card">
+                    <div class="pricing-name">Nitro Basic</div>
+                    <div class="pricing-price">$<span id="basicPrice">2.99</span></div>
+                    <div class="pricing-period">/month</div>
+                    <ul class="pricing-list">
+                        <li>Custom emojis anywhere</li>
+                        <li>Animated avatar</li>
+                        <li>Custom profile banner</li>
+                        <li>500MB file upload limit</li>
+                    </ul>
+                    <button class="btn-blurple subscribe-btn" data-plan="Nitro Basic" style="width:100%;">Subscribe</button>
+                </div>
+            </div>
+
+            <!-- Nitro -->
+            <div class="col-md-5">
+                <div class="pricing-card popular" style="position:relative;">
+                    <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:#5865F2; color:#fff; font-size:12px; font-weight:700; padding:3px 16px; border-radius:12px; white-space:nowrap;">MOST POPULAR</div>
+                    <div class="pricing-name" style="margin-top:12px;">Nitro</div>
+                    <div class="pricing-price">$<span id="nitroPrice">9.99</span></div>
+                    <div class="pricing-period">/month</div>
+                    <ul class="pricing-list">
+                        <li>Everything in Nitro Basic</li>
+                        <li>2 Free Server Boosts</li>
+                        <li>HD video streaming</li>
+                        <li>Custom themes & effects</li>
+                        <li>Extra emoji slots</li>
+                    </ul>
+                    <button class="btn-blurple subscribe-btn" data-plan="Nitro" style="width:100%; background:linear-gradient(135deg,#FF73FA,#7F7EFF);">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Perks -->
+<section class="section" style="background:#000000;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title" style="color:#fff;">What you get with Nitro</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card-dark">
+                    <div class="card-icon">😂</div>
+                    <div class="card-title">Custom Emojis</div>
+                    <p class="card-text">Use animated emojis anywhere on Discord, not just in your own server.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-dark">
+                    <div class="card-icon">📁</div>
+                    <div class="card-title">Bigger Uploads</div>
+                    <p class="card-text">Upload files up to 500MB to share with friends and communities.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-dark">
+                    <div class="card-icon">🚀</div>
+                    <div class="card-title">Server Boosts</div>
+                    <p class="card-text">Boost your favourite servers to unlock exclusive community perks.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer " style=" background-color: #000000;">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-3">
+                <div class="footer-logo">Discord</div>
+                <p class="footer-tagline">Imagine a place...</p>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="footer-heading">Product</div>
+                <ul class="footer-links">
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="nitro.html">Nitro</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="footer-heading">Legal</div>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2024 Discord Inc.</span>
+            <a href="register.html" class="btn-blurple" style="font-size:14px; padding:8px 20px;">Sign Up</a>
+        </div>
+    </div>
+
+    <br> <br>
+    <img src="https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ac9b4644222140ae614b06_Wordmark.svg" loading="lazy" aria-label="Discord" alt="Discord" class="word">
+
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+$(document).ready(function() {
+
+    $('#billingToggle').on('change', function() {
+        if ($(this).is(':checked')) {
+            $('#basicPrice').text('$2.49');
+            $('#nitroPrice').text('$8.33');
+            $('.save-badge').show();
+        } else {
+            $('#basicPrice').text('$2.99');
+            $('#nitroPrice').text('$9.99');
+            $('.save-badge').hide();
+        }
+    });
+
+    $('.subscribe-btn').on('click', function() {
+        var plan = $(this).data('plan');
+        showToast('Redirecting to subscribe to ' + plan + '...', '💳');
+        setTimeout(function() {
+            window.location.href = 'login.html';
+        }, 2000);
+    });
+
+});
+</script>
+</body>
+</html>

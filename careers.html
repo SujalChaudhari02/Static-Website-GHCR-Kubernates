@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - Discord</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+
+    <style>
+        
+        .dept-btn {
+            background: #f2f3f5;
+            border: 2px solid transparent;
+            border-radius: 20px;
+            padding: 8px 18px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            color: #4f5660;
+        }
+        .dept-btn:hover, .dept-btn.active {
+            background: #5865F2;
+            color: #fff;
+            border-color: #5865F2;
+        }
+
+        
+        .job-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            cursor: pointer;
+            border-left: 4px solid transparent;
+            transition: border-color 0.2s;
+        }
+        .job-card:hover {
+            border-left-color: #5865F2;
+        }
+        .job-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #23272A;
+            margin-bottom: 4px;
+        }
+        .job-dept {
+            font-size: 12px;
+            font-weight: 600;
+            color: #5865F2;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 3px;
+        }
+        .job-location {
+            font-size: 13px;
+            color: #72767d;
+        }
+
+        
+        .perk-pill {
+            background: #f2f3f5;
+            border-radius: 20px;
+            padding: 10px 18px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #23272A;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .perk-pill:hover {
+            background: #5865F2;
+            color: #fff;
+        }
+
+        
+        .value-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 28px;
+            height: 100%;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+            border-top: 4px solid #5865F2;
+        }
+        .value-icon { font-size: 32px; margin-bottom: 12px; }
+        .value-title { font-size: 17px; font-weight: 700; margin-bottom: 8px; color: #23272A; }
+        .value-text  { font-size: 14px; color: #4f5660; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+    
+<nav class="top-navbar" id="mainNav" style="">
+
+    <a href="index.html" class="nav-logo">
+        <svg width="26" height="20" viewBox="0 0 71 55" fill="none">
+            <path d="M60.1 4.9C55.6 2.8 50.7 1.3 45.7.4c-.3.4-.9 1.3-1.3 2C38.6 1.5 32.9 1.5 27.1 2.4c-.5-.7-1.1-1.6-1.4-2C20.6 1.3 15.7 2.8 11.1 4.9 1.7 18.7-.9 32.1.3 45.4c6.2 4.6 12.1 7.3 17.8 9.1 1.4-1.9 2.7-3.9 3.8-6-1.9-.7-3.8-1.6-5.6-2.7.5-.3 1-.7 1.4-1 11.6 4.8 24.1 4.8 35.6 0 .4.3.9.7 1.4 1-1.8 1.1-3.7 2-5.6 2.7 1.1 2.1 2.3 4.1 3.7 6 5.8-1.8 11.7-4.5 17.8-9.1C72 30.1 68.1 16.8 60.1 4.9ZM23.7 37.3c-3.5 0-6.4-3.2-6.4-7.1s2.9-7.2 6.4-7.2 6.5 3.2 6.4 7.2c0 3.9-2.8 7.1-6.4 7.1Zm23.6 0c-3.5 0-6.4-3.2-6.4-7.1s2.9-7.2 6.4-7.2 6.4 3.2 6.4 7.2c0 3.9-2.8 7.1-6.4 7.1Z" fill="#fff"/>
+        </svg>
+        Discord
+    </a>
+
+    <ul class="nav-center">
+        
+        <li class="d-lg-none d-flex justify-content-between align-items-center w-100 mb-4 pb-3 border-bottom border-secondary">
+            <span style="font-weight: 800; font-size: 20px; color: #fff;">Discord</span>
+            <button id="closeMenuBtn" style="background: none; border: none; font-size: 32px; cursor: pointer; color: #b5bac1; line-height: 1;"><i class="bi bi-x"></i></button>
+        </li>
+
+        <li><a href="download.html">Download</a></li>
+
+        <li><a href="nitro.html">Nitro</a></li>
+
+        <li>
+            <span>Discover <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:220px;">
+                <a href="discover.html">
+                    <div class="dd-icon" style="background:#eef0ff;">🔍</div>
+                    <div><div class="dd-label">Server Directory</div><div class="dd-sub">Browse all communities</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff0f0;">🎮</div>
+                    <div><div class="dd-label">Trending Games</div><div class="dd-sub">Popular gaming servers</div></div>
+                </a>
+                <!-- <a href="#">
+                    <div class="dd-icon" style="background:#f0fff4;">🌟</div>
+                    <div><div class="dd-label">Featured Servers</div><div class="dd-sub">Staff picks</div></div>
+                </a> -->
+            </div>
+        </li>
+
+        <li>
+            <span>Safety <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:210px;">
+                <a href="safety.html">
+                    <div class="dd-icon" style="background:#f0fff4;">🛡️</div>
+                    <div><div class="dd-label">Safety Center</div><div class="dd-sub">Tools &amp; resources</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff5f5;">👨‍👩‍👧</div>
+                    <div><div class="dd-label">Family Center</div><div class="dd-sub">For parents &amp; teens</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#eef0ff;">📋</div>
+                    <div><div class="dd-label">Guidelines</div><div class="dd-sub">Community standards</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Quests <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff8e1;">⚔️</div>
+                    <div><div class="dd-label">Active Quests</div><div class="dd-sub">Complete &amp; earn rewards</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f3e5f5;">🏆</div>
+                    <div><div class="dd-label">Leaderboard</div><div class="dd-sub">Top players</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Support <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#e3f2fd;">❓</div>
+                    <div><div class="dd-label">Help Center</div><div class="dd-sub">FAQs &amp; guides</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fce4ec;">💬</div>
+                    <div><div class="dd-label">Contact Us</div><div class="dd-sub">Get in touch</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f1f8e9;">🐛</div>
+                    <div><div class="dd-label">Bug Reports</div><div class="dd-sub">Report an issue</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Blog <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#f0f0f0;">📰</div>
+                    <div><div class="dd-label">Latest News</div><div class="dd-sub">What's new at Discord</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#e8f5e9;">📢</div>
+                    <div><div class="dd-label">Announcements</div><div class="dd-sub">Product updates</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fce4ec;">🎉</div>
+                    <div><div class="dd-label">Engineering Blog</div><div class="dd-sub">Behind the scenes</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span>Developers <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:210px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#eef0ff;">📖</div>
+                    <div><div class="dd-label">Documentation</div><div class="dd-sub">API reference &amp; guides</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f0fff4;">🤖</div>
+                    <div><div class="dd-label">Developer Portal</div><div class="dd-sub">Build bots &amp; apps</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff8e1;">💻</div>
+                    <div><div class="dd-label">GameSDK</div><div class="dd-sub">Integrate Discord</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li><a href="careers.html">Careers</a></li>
+        
+        <li class="d-lg-none mt-auto pt-4 w-100 border-top border-secondary text-center">
+            <a href="login.html" class="btn w-100 mb-3 text-center" style="display: flex; align-items: center;justify-content: center; background: #5865F2; color: #fff; border-radius: 10px; font-weight: 600; padding: 10px 0;">Log In</a>
+            <a href="download.html" class="btn w-100 text-center" style="display: flex; align-items: center;justify-content: center; background: #fff; color: #23272A; border-radius: 10px; font-weight: 600; padding: 10px 0;">Download for Windows</a>
+        </li>
+
+    </ul>
+
+    <div class="nav-right d-flex align-items-center">
+        <a href="login.html" class="nav-login-btn" style="border-radius: 15px;">Log In</a>
+        <button class="nav-hamburger" id="mobileMenuBtn"><i class="bi bi-list"></i></button>
+    </div>
+
+</nav>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+
+
+<section style="background:linear-gradient(180deg, #5865F2 0%, #404EED 60%, #23272A 100%); padding:120px 0 70px; text-align:center;">
+    <br><br>
+    <div class="container">
+        <div style="font-size:56px; margin-bottom:16px;">🚀</div>
+        <h1 style="font-size:clamp(32px,5vw,60px); font-weight:900; color:#fff; margin-bottom:14px;">
+            Work at Discord
+        </h1>
+        <br>
+        <p style="font-size:17px; color:rgba(255,255,255,0.8); max-width:520px; margin:0 auto 32px; line-height:1.7;">
+            Help us build a place where millions of people come together every day. Join our team of 700+ passionate people.
+        </p>
+        <br>
+        <br>
+        <a href="#openings" style="background:#fff; color:#5865F2; border-radius:24px; padding:12px 28px; font-size:16px; font-weight:700; text-decoration:none;">
+            See Open Roles
+        </a>
+        <br>
+        <br>
+        <br>
+        <br>
+    </div>
+</section>
+
+
+
+
+
+
+<section style="background:#f2f3f5; padding:70px 0;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 style="font-size:34px; font-weight:800; color:#23272A;">Our Values</h2>
+            <p style="font-size:16px; color:#4f5660;">What guides the way we work and build.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <div class="value-title">Giving Voice</div>
+                    <p class="value-text">We give people the power to connect and build communities that matter to them.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="value-card" style="border-top-color:#57F287;">
+                    <div class="value-icon">🌈</div>
+                    <div class="value-title">Diversity First</div>
+                    <p class="value-text">Different backgrounds and perspectives make our product and team stronger.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="value-card" style="border-top-color:#FEE75C;">
+                    <div class="value-icon">💡</div>
+                    <div class="value-title">Always Innovating</div>
+                    <p class="value-text">We push limits and try new things. Curiosity and creativity are celebrated here.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="value-card" style="border-top-color:#ED4245;">
+                    <div class="value-icon">❤️</div>
+                    <div class="value-title">Create Joy</div>
+                    <p class="value-text">We make our product fun and our workplace genuinely enjoyable to be part of.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section style="background:#fff; padding:70px 0;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 style="font-size:34px; font-weight:800; color:#23272A;">Perks & Benefits</h2>
+            <p style="font-size:16px; color:#4f5660;">We take care of our people so they can take care of our users.</p>
+        </div>
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+            <div class="perk-pill">🏥 Full Healthcare</div>
+            <div class="perk-pill">🏠 Remote Friendly</div>
+            <div class="perk-pill">💰 Competitive Pay</div>
+            <div class="perk-pill">📚 Learning Budget</div>
+            <div class="perk-pill">✈️ Unlimited PTO</div>
+            <div class="perk-pill">💎 Free Nitro</div>
+            <div class="perk-pill">🧘 Mental Health Support</div>
+            <div class="perk-pill">👶 Parental Leave</div>
+            <div class="perk-pill">📈 Stock Options</div>
+            <div class="perk-pill">🖥️ Home Office Budget</div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="openings" style="background:#f2f3f5; padding:70px 0;">
+    <div class="container">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4">
+            <h2 style="font-size:32px; font-weight:800; color:#23272A; margin:0;">Open Positions</h2>
+            <span style="background:#5865F2; color:#fff; border-radius:20px; padding:5px 16px; font-size:14px; font-weight:700;">10 Roles</span>
+        </div>
+
+        
+        <div class="d-flex gap-2 flex-wrap mb-4">
+            <button class="dept-btn active" data-dept="all">All</button>
+            <button class="dept-btn" data-dept="engineering">Engineering</button>
+            <button class="dept-btn" data-dept="design">Design</button>
+            <button class="dept-btn" data-dept="product">Product</button>
+            <button class="dept-btn" data-dept="marketing">Marketing</button>
+            <button class="dept-btn" data-dept="trust">Trust & Safety</button>
+        </div>
+
+        
+        <div class="job-card" data-dept="engineering" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Engineering</div>
+                <div class="job-title">Senior iOS Engineer</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>San Francisco, CA &nbsp;·&nbsp; Remote OK</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="engineering" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Engineering</div>
+                <div class="job-title">Backend Engineer – Infrastructure</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>Remote</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="engineering" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Engineering</div>
+                <div class="job-title">Machine Learning Engineer</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>San Francisco, CA &nbsp;·&nbsp; Hybrid</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="design" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Design</div>
+                <div class="job-title">Senior Product Designer</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>San Francisco, CA</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="design" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Design</div>
+                <div class="job-title">Brand Designer</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>Remote</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="product" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Product</div>
+                <div class="job-title">Product Manager – Gaming</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>Remote</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="marketing" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Marketing</div>
+                <div class="job-title">Social Media Manager</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>San Francisco, CA</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="marketing" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Marketing</div>
+                <div class="job-title">Growth Marketing Analyst</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>Remote</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="trust" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Trust & Safety</div>
+                <div class="job-title">Trust & Safety Analyst</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>Remote</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <div class="job-card" data-dept="trust" onclick="showToast('Opening application form...', '📝')">
+            <div>
+                <div class="job-dept">Trust & Safety</div>
+                <div class="job-title">Policy Manager</div>
+                <div class="job-location"><i class="bi bi-geo-alt me-1"></i>San Francisco, CA &nbsp;·&nbsp; Hybrid</div>
+            </div>
+            <i class="bi bi-arrow-right" style="font-size:20px; color:#5865F2;"></i>
+        </div>
+
+        <p id="noResults" style="display:none; text-align:center; color:#72767d; padding:24px; font-size:15px;">
+            No openings in this department right now. Check back soon!
+        </p>
+
+    </div>
+</section>
+
+
+
+<section style="background:#5865F2; padding:70px 0; text-align:center;">
+    <div class="container">
+        <h2 style="font-size:36px; font-weight:900; color:#fff; margin-bottom:14px;">Don't see the right role?</h2>
+        <p style="font-size:16px; color:rgba(255,255,255,0.8); margin-bottom:28px;">
+            We're always looking for great people. Send us your resume and we'll keep you in mind.
+        </p>
+        <button onclick="showToast('Your email has been noted! We will reach out soon.', '✅')"
+            style="background:#fff; color:#5865F2; border:none; border-radius:24px; padding:13px 30px; font-size:16px; font-weight:700; cursor:pointer;">
+            Get in touch
+        </button>
+    </div>
+</section>
+
+
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-3">
+                <div class="footer-logo">Discord</div>
+                <p class="footer-tagline">Imagine a place…</p>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="footer-heading">Product</div>
+                <ul class="footer-links">
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="nitro.html">Nitro</a></li>
+                    <li><a href="discover.html">Discover</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="footer-heading">Company</div>
+                <ul class="footer-links">
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="footer-heading">Support</div>
+                <ul class="footer-links">
+                    <li><a href="safety.html">Safety</a></li>
+                    <li><a href="#">Help Center</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="footer-heading">Legal</div>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2024 Discord Inc.</span>
+            <a href="login.html" class="btn-blurple" style="font-size:14px; padding:8px 20px;">Log In</a>
+        </div>
+    </div>
+    <img src="https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ac9b4644222140ae614b06_Wordmark.svg" loading="lazy" aria-label="Discord" alt="Discord" class="word">
+</footer>
+
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+<script>
+    
+    function showToast(msg, icon) {
+        icon = icon || 'ℹ️';
+        var t = $('<div class="toast-msg">' + icon + ' <span>' + msg + '</span></div>');
+        $('body').append(t);
+        setTimeout(function(){ t.addClass('show'); }, 50);
+        setTimeout(function(){
+            t.removeClass('show');
+            setTimeout(function(){ t.remove(); }, 300);
+        }, 2800);
+    }
+
+    
+    $('.dept-btn').on('click', function() {
+        var dept = $(this).data('dept');
+
+        
+        $('.dept-btn').removeClass('active');
+        $(this).addClass('active');
+
+        
+        if (dept === 'all') {
+            $('.job-card').show();
+        } else {
+            $('.job-card').hide();
+            $('.job-card[data-dept="' + dept + '"]').show();
+        }
+
+        
+        var visible = $('.job-card:visible').length;
+        if (visible === 0) {
+            $('#noResults').show();
+        } else {
+            $('#noResults').hide();
+        }
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Servers - Discord</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <style>
+        .nav-center li a{
+            color: black;
+        }
+    </style>
+</head>
+<body >
+
+    
+<nav class="top-navbar" id="mainNav" style=" top: 10px;">
+
+    <a href="index.html" class="nav-logo" style="color: black;">
+        <svg width="26" height="20" viewBox="0 0 71 55" fill="none" >
+            <path d="M60.1 4.9C55.6 2.8 50.7 1.3 45.7.4c-.3.4-.9 1.3-1.3 2C38.6 1.5 32.9 1.5 27.1 2.4c-.5-.7-1.1-1.6-1.4-2C20.6 1.3 15.7 2.8 11.1 4.9 1.7 18.7-.9 32.1.3 45.4c6.2 4.6 12.1 7.3 17.8 9.1 1.4-1.9 2.7-3.9 3.8-6-1.9-.7-3.8-1.6-5.6-2.7.5-.3 1-.7 1.4-1 11.6 4.8 24.1 4.8 35.6 0 .4.3.9.7 1.4 1-1.8 1.1-3.7 2-5.6 2.7 1.1 2.1 2.3 4.1 3.7 6 5.8-1.8 11.7-4.5 17.8-9.1C72 30.1 68.1 16.8 60.1 4.9ZM23.7 37.3c-3.5 0-6.4-3.2-6.4-7.1s2.9-7.2 6.4-7.2 6.5 3.2 6.4 7.2c0 3.9-2.8 7.1-6.4 7.1Zm23.6 0c-3.5 0-6.4-3.2-6.4-7.1s2.9-7.2 6.4-7.2 6.4 3.2 6.4 7.2c0 3.9-2.8 7.1-6.4 7.1Z" fill="#000000" />
+        </svg>
+        Discord
+    </a>
+
+    <ul class="nav-center" style="color: black;">
+        
+        <li class="d-lg-none d-flex justify-content-between align-items-center w-100 mb-4 pb-3 border-bottom border-secondary">
+            <span style="font-weight: 800; font-size: 20px; color: #fff;">Discord</span>
+            <button id="closeMenuBtn" style="background: none; border: none; font-size: 32px; cursor: pointer; color: #b5bac1; line-height: 1;"><i class="bi bi-x"></i></button>
+        </li>
+
+        <li><a href="download.html">Download</a></li>
+
+        <li><a href="nitro.html">Nitro</a></li>
+
+        <li>
+            <span style="color: black;">Discover <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:220px;">
+                <a href="discover.html">
+                    <div class="dd-icon" style="background:#eef0ff;">🔍</div>
+                    <div><div class="dd-label">Server Directory</div><div class="dd-sub">Browse all communities</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff0f0;">🎮</div>
+                    <div><div class="dd-label">Trending Games</div><div class="dd-sub">Popular gaming servers</div></div>
+                </a>
+                <!-- <a href="#">
+                    <div class="dd-icon" style="background:#f0fff4;">🌟</div>
+                    <div><div class="dd-label">Featured Servers</div><div class="dd-sub">Staff picks</div></div>
+                </a> -->
+            </div>
+        </li>
+
+        <li>
+            <span style="color: black;">Safety <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:210px;">
+                <a href="safety.html">
+                    <div class="dd-icon" style="background:#f0fff4;">🛡️</div>
+                    <div><div class="dd-label">Safety Center</div><div class="dd-sub">Tools &amp; resources</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff5f5;">👨‍👩‍👧</div>
+                    <div><div class="dd-label">Family Center</div><div class="dd-sub">For parents &amp; teens</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#eef0ff;">📋</div>
+                    <div><div class="dd-label">Guidelines</div><div class="dd-sub">Community standards</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span style="color: black;">Quests <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff8e1;">⚔️</div>
+                    <div><div class="dd-label">Active Quests</div><div class="dd-sub">Complete &amp; earn rewards</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f3e5f5;">🏆</div>
+                    <div><div class="dd-label">Leaderboard</div><div class="dd-sub">Top players</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span style="color: black;">Support <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#e3f2fd;">❓</div>
+                    <div><div class="dd-label">Help Center</div><div class="dd-sub">FAQs &amp; guides</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fce4ec;">💬</div>
+                    <div><div class="dd-label">Contact Us</div><div class="dd-sub">Get in touch</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f1f8e9;">🐛</div>
+                    <div><div class="dd-label">Bug Reports</div><div class="dd-sub">Report an issue</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span style="color: black;">Blog <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:200px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#f0f0f0;">📰</div>
+                    <div><div class="dd-label">Latest News</div><div class="dd-sub">What's new at Discord</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#e8f5e9;">📢</div>
+                    <div><div class="dd-label">Announcements</div><div class="dd-sub">Product updates</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fce4ec;">🎉</div>
+                    <div><div class="dd-label">Engineering Blog</div><div class="dd-sub">Behind the scenes</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li>
+            <span style="color: black;">Developers <i class="bi bi-chevron-down nav-chevron"></i></span>
+            <div class="nav-dropdown" style="min-width:210px;">
+                <a href="#">
+                    <div class="dd-icon" style="background:#eef0ff;">📖</div>
+                    <div><div class="dd-label">Documentation</div><div class="dd-sub">API reference &amp; guides</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#f0fff4;">🤖</div>
+                    <div><div class="dd-label">Developer Portal</div><div class="dd-sub">Build bots &amp; apps</div></div>
+                </a>
+                <a href="#">
+                    <div class="dd-icon" style="background:#fff8e1;">💻</div>
+                    <div><div class="dd-label">GameSDK</div><div class="dd-sub">Integrate Discord</div></div>
+                </a>
+            </div>
+        </li>
+
+        <li><a href="careers.html">Careers</a></li>
+        
+        <li class="d-lg-none mt-auto pt-4 w-100 border-top border-secondary text-center">
+            <a href="login.html" class="btn w-100 mb-3 text-center" style="display: flex; align-items: center;justify-content: center; background: #5865F2; color: #fff; border-radius: 10px; font-weight: 600; padding: 10px 0;">Log In</a>
+            <a href="download.html" class="btn w-100 text-center" style="display: flex; align-items: center;justify-content: center; background: #fff; color: #23272A; border-radius: 10px; font-weight: 600; padding: 10px 0;">Download for Windows</a>
+        </li>
+
+    </ul>
+
+    <div class="nav-right d-flex align-items-center">
+        <a href="login.html" class="nav-login-btn" style="border-radius: 15px;">Log In</a>
+        <button class="nav-hamburger" id="mobileMenuBtn"><i class="bi bi-list"></i></button>
+    </div>
+
+</nav>
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+
+
+
+<section class="discover-hero" style=" background-color: #E4E6FF; height: 670px;">
+    <img src="https://cdn.discordapp.com/assets/content/dafda44f44badbcedf8756785503bb2fda6a6ce8211be3bab03633ba1ecdf2cf.png" class="wumpus__17410" alt="" loading="lazy" style="position: absolute; right: 16%; top: 32%;">
+    <div class="container" style=" height: 670px; width: 800px; ">
+        <h1 style="font-size: 109px;         line-height: 89%; color: #4957EF; font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;">DISCOVER YOUR NEXT FAVORITE SERVER</h1>
+        <br><br>
+        <p style="color: black;">Find a new space to play games, chill with friends, and hang out.</p>
+    </div>
+</section>
+
+
+<section class="section section-gray" style="background-color: #E4E6FF;">
+    <div class="container">
+
+        <div class="filter-btns" style="padding: 10px;">
+            <button class="filter-btn active" data-cat="all" style="padding: 19px; margin: auto 20px auto 20px">🌍 All</button>
+            <button class="filter-btn" data-cat="gaming" style="padding: 19px;  margin: auto 20px auto 20px">🎮 Gaming</button>
+            <button class="filter-btn" data-cat="music" style="padding: 19px;  margin: auto 20px auto 20px">🎵 Music</button>
+            <button class="filter-btn" data-cat="education" style="padding: 19px;  margin: auto 20px auto 20px">📚 Education</button>
+            <button class="filter-btn" data-cat="art" style="padding: 19px;  margin: auto 20px auto 20px">🎨 Art</button>
+            <button class="filter-btn" data-cat="tech" style="padding: 19px;  margin: auto 20px auto 20px">💻 Technology</button>
+        </div>
+
+        
+        <div class="row g-4">
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="gaming">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#5865F2,#404EED);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">🎮</div>
+                        <div class="server-name">Pro Gamers Hub</div>
+                        <div class="server-desc">Find your squad and play together every day.</div>
+                        <div class="server-online"><span class="online-dot"></span> 18,432 online</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="music">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#ED4245,#FEE75C);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">🎵</div>
+                        <div class="server-name">Music World</div>
+                        <div class="server-desc">Share and discover music from every genre.</div>
+                        <div class="server-online"><span class="online-dot"></span> 5,210 online</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="education">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#57F287,#23A55A);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">📚</div>
+                        <div class="server-name">Study Together</div>
+                        <div class="server-desc">Study groups, homework help and more.</div>
+                        <div class="server-online"><span class="online-dot"></span> 9,874 online</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="art">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#FF73FA,#7F7EFF);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">🎨</div>
+                        <div class="server-name">Artists United</div>
+                        <div class="server-desc">Share artwork and get feedback from artists.</div>
+                        <div class="server-online"><span class="online-dot"></span> 3,321 online</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="tech">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#23272A,#5865F2);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">💻</div>
+                        <div class="server-name">Dev Community</div>
+                        <div class="server-desc">Programmers sharing projects and helping each other.</div>
+                        <div class="server-online"><span class="online-dot"></span> 22,100 online</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="gaming">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#FEE75C,#ED4245);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">🏆</div>
+                        <div class="server-name">Esports Arena</div>
+                        <div class="server-desc">Competitive gaming, tournaments and streams.</div>
+                        <div class="server-online"><span class="online-dot"></span> 31,200 online</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="education">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#5865F2,#57F287);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">🧪</div>
+                        <div class="server-name">Science Hub</div>
+                        <div class="server-desc">Discuss science, share research and learn together.</div>
+                        <div class="server-online"><span class="online-dot"></span> 6,540 online</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3 server-item" data-cat="music">
+                <div class="server-card">
+                    <div class="server-banner" style="background:linear-gradient(135deg,#FF73FA,#FEE75C);"></div>
+                    <div class="server-body">
+                        <div class="server-emoji">🎤</div>
+                        <div class="server-name">Lofi Vibes</div>
+                        <div class="server-desc">Chill lofi beats and music recommendations 24/7.</div>
+                        <div class="server-online"><span class="online-dot"></span> 4,880 online</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-3">
+                <div class="footer-logo">Discord</div>
+                <p class="footer-tagline">Imagine a place...</p>
+            </div>
+            <div class="col-6 col-md-2">
+                <div class="footer-heading">Product</div>
+                <ul class="footer-links">
+                    <li><a href="download.html">Download</a></li>
+                    <li><a href="nitro.html">Nitro</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2024 Discord Inc.</span>
+            <a href="register.html" class="btn-blurple" style="font-size:14px; padding:8px 20px;">Sign Up</a>
+        </div>
+    </div>
+    <img src="https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ac9b4644222140ae614b06_Wordmark.svg" loading="lazy" aria-label="Discord" alt="Discord" class="word">
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+$(document).ready(function() {
+
+    $('.filter-btn').on('click', function() {
+        var cat = $(this).data('cat');
+        $('.filter-btn').removeClass('active');
+        $(this).addClass('active');
+
+        if (cat === 'all') {
+            $('.server-item').show();
+        } else {
+            $('.server-item').hide();
+            $('.server-item[data-cat="' + cat + '"]').show();
+        }
+    });
+
+    $('.server-card').on('click', function() {
+        var name = $(this).find('.server-name').text();
+        showToast('You need to login to join ' + name, '🔒');
+    });
+
+});
+</script>
+</body>
+</html>
